@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Administrator",
+      "email": "admin@school.local",
+      "role": "admin",
+      "passwordHash": "$2b$10$WJaaD6ZT2cVZShgjAtvaZON4RXpLXLvThsvNBBQcbkAosdWvh7fpK",
+      "createdAt": "2025-10-22T15:00:11.659Z"
+    }
+  ]
+}
